@@ -373,15 +373,10 @@
             <p class="text-sm text-neutral-400 leading-relaxed">
               Outside of work, I’m deep into cinema, pop culture, and dissecting what makes people care. I enjoy turning everyday frustrations into structured products and meeting people who take pride in what they build.
             </p>
-            <div class="flex flex-wrap gap-2 pt-1 font-mono text-[10px] text-neutral-300">
-              <span class="px-2.5 py-1 rounded-full border border-white/15 bg-black/30">Cinema</span>
-              <span class="px-2.5 py-1 rounded-full border border-white/15 bg-black/30">Pop Culture</span>
-              <span class="px-2.5 py-1 rounded-full border border-white/15 bg-black/30">First-Principles</span>
-            </div>
           </div>
         </div>
 
-        <div class="mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+        <div class="hidden md:flex mt-16 pt-8 border-t border-white/10 flex-wrap items-center justify-between gap-4">
           <button type="button" data-route="home" class="route-trigger text-xs font-mono text-neutral-400 hover:text-white transition-colors">
             &larr; Back to Home
           </button>
@@ -395,18 +390,39 @@
     <!-- ==================== TAB 3: PRESENT & STRUCTURED BUSINESSES ==================== -->
     <section id="panel-businesses" class="tab-panel scroll-mt-16 py-10 sm:py-20">
       <div class="max-w-5xl mx-auto px-5 sm:px-8 space-y-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div class="space-y-2">
-            <span class="font-mono text-xs uppercase tracking-[0.22em] text-[#B8D97A]">
+        <!-- Editorial Graphic Header Card (Cohesive with Home, Chronicle & Contact) -->
+        <div class="rounded-3xl bg-[#121212] border border-white/15 p-6 sm:p-8 grid md:grid-cols-12 gap-6 sm:gap-8 items-center">
+          <div class="md:col-span-4 flex items-center justify-center">
+            <div class="w-full max-w-[210px] h-32 rounded-2xl bg-gradient-to-b from-[#17241A] to-[#0E130F] border border-[#B8D97A]/30 p-3.5 flex flex-col justify-between shadow-xl">
+              <div class="flex items-center justify-between text-[9px] font-mono text-[#B8D97A]">
+                <span>VENTURES</span>
+                <span>&bull; 04</span>
+              </div>
+              <svg viewBox="0 0 180 56" class="w-full h-12 text-[#B8D97A]" fill="none">
+                <circle cx="28" cy="28" r="4" fill="currentColor" />
+                <circle cx="72" cy="14" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="116" cy="38" r="3.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="154" cy="20" r="4" fill="currentColor" />
+                <path d="M32 26 L68 15 M75 16 L112 36 M120 36 L150 22" stroke="currentColor" stroke-width="1.5" />
+              </svg>
+              <div class="flex items-center justify-between text-[9px] font-mono text-neutral-400">
+                <span>AGENCY</span>
+                <span>PRODUCTS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-8 space-y-2.5 text-center md:text-left">
+            <span class="font-mono text-xs uppercase tracking-[0.22em] text-[#B8D97A] block">
               Drishtanta Baruah &middot; Businesses
             </span>
-            <h2 class="font-serif text-4xl sm:text-5xl text-white tracking-tight">
+            <h2 class="font-serif text-3xl sm:text-5xl text-white tracking-tight">
               Present &amp; structured businesses.
             </h2>
+            <p class="text-xs sm:text-sm font-mono text-neutral-400">
+              “I always make businesses that solve problems that I myself face.”
+            </p>
           </div>
-          <p class="text-xs sm:text-sm font-mono text-neutral-300 border border-white/15 bg-[#121212] px-4 py-2 rounded-full">
-            “I always make businesses that solve problems that I myself face.”
-          </p>
         </div>
 
         <!-- Pinboard on Laptop (md+), Clean Full-Width Stack on Mobile -->
@@ -533,7 +549,7 @@
           </div>
         </div>
 
-        <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+        <div class="hidden md:flex pt-4 border-t border-white/10 flex-wrap items-center justify-between gap-4">
           <button type="button" data-route="roadmap" class="route-trigger text-xs font-mono text-neutral-400 hover:text-white transition-colors">
             &larr; Chronicle
           </button>
@@ -610,7 +626,7 @@
             <button
               type="button"
               data-route="home"
-              class="route-trigger px-6 py-3.5 rounded-full border border-white/15 hover:border-[#B8D97A] text-neutral-200 hover:text-white text-xs sm:text-sm font-semibold transition-colors"
+              class="hidden md:inline-flex route-trigger px-6 py-3.5 rounded-full border border-white/15 hover:border-[#B8D97A] text-neutral-200 hover:text-white text-xs sm:text-sm font-semibold transition-colors"
             >
               &larr; Back to Home
             </button>
