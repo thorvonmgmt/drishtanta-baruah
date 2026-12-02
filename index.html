@@ -37,11 +37,14 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
     .tab-panel {
-      display: none;
+      display: none !important;
       animation: fadeUp 0.28s ease-out;
     }
     .tab-panel.active {
-      display: block;
+      display: block !important;
+    }
+    #panel-home.active {
+      display: flex !important;
     }
     @keyframes fadeUp {
       from { opacity: 0; transform: translateY(8px); }
@@ -54,13 +57,14 @@
 </head>
 <body class="min-h-screen flex flex-col bg-[#0A0A0A] text-[#F4F4F0] antialiased selection:bg-[#B8D97A] selection:text-[#0A0A0A]">
 
-  <!-- Minimal Obsidian Top Bar (Desktop Only: Home, Roadmap, Businesses) -->
+  <!-- Minimal Obsidian Top Bar (Desktop Only: Home, Roadmap, Businesses, Contact) -->
   <header class="hidden md:block sticky top-0 z-30 bg-[#0A0A0A]/90 backdrop-blur border-b border-white/10">
     <div class="max-w-6xl mx-auto px-8 h-16 flex items-center justify-center">
       <nav class="flex items-center gap-10 text-xs font-medium tracking-wide text-neutral-400">
         <button type="button" data-route="home" class="nav-link route-trigger hover:text-white transition-colors">home</button>
         <button type="button" data-route="roadmap" class="nav-link route-trigger hover:text-white transition-colors">roadmap</button>
         <button type="button" data-route="businesses" class="nav-link route-trigger hover:text-white transition-colors">businesses</button>
+        <button type="button" data-route="contact" class="nav-link route-trigger hover:text-white transition-colors">contact</button>
       </nav>
     </div>
   </header>
@@ -134,6 +138,14 @@
               class="route-trigger px-6 py-3.5 rounded-full border border-white/15 hover:border-[#B8D97A] text-neutral-200 hover:text-white text-xs sm:text-sm font-semibold transition-colors"
             >
               View Businesses &rarr;
+            </button>
+
+            <button
+              type="button"
+              data-route="contact"
+              class="route-trigger px-6 py-3.5 rounded-full border border-white/15 hover:border-[#B8D97A] text-neutral-200 hover:text-white text-xs sm:text-sm font-semibold transition-colors"
+            >
+              Contact &rarr;
             </button>
           </div>
         </div>
@@ -255,84 +267,81 @@
           </svg>
 
           <div class="space-y-10 md:space-y-14 relative z-10">
-            <!-- 01 -->
+            <!-- 01: Class 6 (2020) -->
             <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
               <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
               <div class="md:text-right space-y-2">
-                <span class="font-mono text-xs text-[#B8D97A]">01 &middot; ~200K VIEWS</span>
+                <span class="font-mono text-xs text-[#B8D97A]">2020 &middot; CLASS 6 &middot; ~200K VIEWS</span>
                 <h3 class="font-display font-bold text-xl text-white">YouTube &amp; Self-Taught Craft</h3>
                 <p class="text-sm text-neutral-400 leading-relaxed">
-                  Started a YouTube channel and did everything myself — content creation, graphic designing, video editing, and studying every trend. Scaled it to ~200K views.
+                  Started a YouTube channel back in Class 6 and did everything myself — content creation, graphic designing, video editing, and studying every trend. Scaled it to ~200K views.
                 </p>
               </div>
               <div class="hidden md:block"></div>
             </div>
 
-            <!-- 02 -->
+            <!-- 02: Class 8 (2022) -->
             <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
               <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
               <div class="hidden md:block"></div>
               <div class="space-y-2">
-                <span class="font-mono text-xs text-[#B8D97A]">02 &middot; DESIGN &amp; PACKAGING</span>
-                <h3 class="font-display font-bold text-xl text-white">Founders, Businesses &amp; Educators</h3>
+                <span class="font-mono text-xs text-[#B8D97A]">2022 &middot; CLASS 8 &middot; DESIGN</span>
+                <h3 class="font-display font-bold text-xl text-white">Thumbnails &amp; Graphics for Founders &amp; Educators</h3>
                 <p class="text-sm text-neutral-400 leading-relaxed">
-                  Designed thumbnails and graphics for founders, businesses, and educators — learning how visual packaging drives clicks and trust.
+                  In Class 8, I started designing thumbnails and graphics for founders, businesses, and educators — learning how visual packaging drives clicks, trust, and retention.
                 </p>
               </div>
             </div>
 
-            <!-- 03 -->
+            <!-- 03: Class 10 (2024) -->
             <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
               <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
               <div class="md:text-right space-y-2">
-                <span class="font-mono text-xs text-[#B8D97A]">03 &middot; STARTUPS</span>
-                <h3 class="font-display font-bold text-xl text-white">Working with Startup Founders</h3>
+                <span class="font-mono text-xs text-[#B8D97A]">2024 &middot; CLASS 10 &middot; INSTAGRAM &amp; STARTUPS</span>
+                <h3 class="font-display font-bold text-xl text-white">Instagram Content &amp; Startup Founders</h3>
                 <p class="text-sm text-neutral-400 leading-relaxed">
-                  Worked directly for startups and startup founders, seeing how teams ship, position products, and grow from the inside.
+                  By Class 10, I moved deep into Instagram content and worked directly with startups and startup founders — seeing how teams ship, position products, and grow from the inside.
                 </p>
               </div>
               <div class="hidden md:block"></div>
             </div>
 
-            <!-- 04 -->
-            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
-              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
-              <div class="hidden md:block"></div>
-              <div class="space-y-2">
-                <span class="font-mono text-xs text-[#B8D97A]">04 &middot; OUTREACH &amp; SALES</span>
-                <h3 class="font-display font-bold text-xl text-white">Out-Pitching Websites &amp; Social Media</h3>
-                <p class="text-sm text-neutral-400 leading-relaxed">
-                  Did out-pitching and sales for websites and social media for a brief period — learning how to pitch value and close deals directly.
-                </p>
-              </div>
-            </div>
-
-            <!-- 05 -->
+            <!-- 04: Class 11 Onwards (2025 - Present) -->
             <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
               <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
-              <div class="md:text-right space-y-2">
-                <span class="font-mono text-xs text-[#B8D97A]">05 &middot; AGENCY</span>
-                <h3 class="font-display font-bold text-xl text-white">Post-Production &amp; Distribution</h3>
-                <p class="text-sm text-neutral-400 leading-relaxed">
-                  Launched my own agency — <strong>Thorvon Media</strong> — providing post-production and distribution so great content reaches its audience.
-                </p>
-              </div>
-              <div class="hidden md:block"></div>
-            </div>
-
-            <!-- 06 -->
-            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
-              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
               <div class="hidden md:block"></div>
               <div class="space-y-2">
-                <span class="font-mono text-xs text-[#B8D97A]">06 &middot; FRAMEWORKS</span>
-                <h3 class="font-display font-bold text-xl text-white">Business Study &amp; College Network</h3>
+                <span class="font-mono text-xs text-[#B8D97A]">2025 – PRESENT &middot; CLASS 11 ONWARDS</span>
+                <h3 class="font-display font-bold text-xl text-white">Sales, Out-Pitching &amp; My Own Agency</h3>
                 <p class="text-sm text-neutral-400 leading-relaxed">
-                  Continuously studying businesses and building references and frameworks for a network to pursue during and after college.
+                  From Class 11 onwards, I did out-pitching and sales for websites and social media, and launched my own agency — <strong>Thorvon Media</strong> — providing post-production and distribution.
                 </p>
               </div>
             </div>
+
+            <!-- 05: Class 12 (2026 - Now) -->
+            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
+              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
+              <div class="md:text-right space-y-2">
+                <span class="font-mono text-xs text-[#B8D97A]">2026 &middot; CLASS 12 (NOW) &middot; FRAMEWORKS</span>
+                <h3 class="font-display font-bold text-xl text-white">Studying Businesses &amp; Building Through College</h3>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                  Now in Class 12, I’m balancing boards while running Thorvon Media, developing structured products like <strong>SecondShelf</strong> and <strong>Save My Boards</strong>, and building frameworks and networks for college and beyond.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
           </div>
+        </div>
+
+        <!-- Personal Note -->
+        <div class="mt-14 rounded-2xl bg-[#121212] border border-white/10 p-6 sm:p-8 space-y-3">
+          <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-[#B8D97A]">
+            A Personal Note
+          </span>
+          <p class="text-sm sm:text-base text-neutral-300 leading-relaxed">
+            Outside of work, I’m currently in Class 12 — figuring out boards, obsessed with cinema, pop culture, and dissecting why certain businesses and stories click while others don’t. I like building things I genuinely wish existed, and meeting people who care about what they make.
+          </p>
         </div>
 
         <div class="mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
@@ -480,9 +489,98 @@
           <button type="button" data-route="roadmap" class="route-trigger text-xs font-mono text-neutral-400 hover:text-white transition-colors">
             &larr; Roadmap
           </button>
-          <a href="mailto:zonack@thorvonmedia.in" class="px-5 py-2.5 rounded-full bg-[#B8D97A] text-[#0A0A0A] text-xs font-bold hover:bg-[#c8e68f] transition-colors">
-            Contact: zonack@thorvonmedia.in &nearr;
+          <button type="button" data-route="contact" class="route-trigger px-5 py-2.5 rounded-full bg-[#B8D97A] text-[#0A0A0A] text-xs font-bold hover:bg-[#c8e68f] transition-colors">
+            Next: Contact &rarr;
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4: CONTACT ==================== -->
+    <section id="panel-contact" class="tab-panel scroll-mt-16 py-12 sm:py-20">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8 space-y-10">
+        <div class="space-y-3">
+          <span class="font-mono text-xs uppercase tracking-[0.22em] text-[#B8D97A]">
+            Drishtanta Baruah &middot; Contact
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-white tracking-tight">
+            Depends on what we’re talking about.
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-400 max-w-xl">
+            Pick the right channel — whether it’s movies and pop culture, networking, or a real business proposition.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-5">
+          <!-- Instagram: Pop Culture & Movies -->
+          <a
+            href="https://instagram.com/drishtantab"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group rounded-3xl bg-[#121212] border border-white/15 hover:border-[#B8D97A]/60 p-7 flex flex-col justify-between transition-all"
+          >
+            <div class="space-y-3">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-pink-300 border border-pink-400/30 px-2.5 py-1 rounded-full inline-block">
+                Pop Culture &amp; Movies
+              </span>
+              <h3 class="font-display font-bold text-xl text-white">Instagram</h3>
+              <p class="text-sm text-neutral-400 leading-relaxed">
+                If you want to talk about pop culture, movies, cinema, or anything casual — DM me here.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-xs font-semibold text-[#B8D97A] group-hover:underline">
+              @drishtantab &nearr;
+            </div>
           </a>
+
+          <!-- LinkedIn: Business & Networking -->
+          <a
+            href="https://www.linkedin.com/in/drishtantabaruah"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group rounded-3xl bg-[#121212] border border-white/15 hover:border-[#B8D97A]/60 p-7 flex flex-col justify-between transition-all"
+          >
+            <div class="space-y-3">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-sky-300 border border-sky-400/30 px-2.5 py-1 rounded-full inline-block">
+                Connect &amp; Network
+              </span>
+              <h3 class="font-display font-bold text-xl text-white">LinkedIn</h3>
+              <p class="text-sm text-neutral-400 leading-relaxed">
+                If you’re looking to connect professionally, talk business, or build in the same space.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-xs font-semibold text-[#B8D97A] group-hover:underline">
+              Connect on LinkedIn &nearr;
+            </div>
+          </a>
+
+          <!-- Email: Business Opportunities & Propositions -->
+          <a
+            href="mailto:zonack@thorvonmedia.in"
+            class="group rounded-3xl bg-[#121212] border border-white/15 hover:border-[#B8D97A]/60 p-7 flex flex-col justify-between transition-all"
+          >
+            <div class="space-y-3">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-[#B8D97A] border border-[#B8D97A]/30 px-2.5 py-1 rounded-full inline-block">
+                Opportunities &amp; Deals
+              </span>
+              <h3 class="font-display font-bold text-xl text-white">Direct Email</h3>
+              <p class="text-sm text-neutral-400 leading-relaxed">
+                Got a business opportunity, agency inquiry, or serious proposition? Send it straight here.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-xs font-semibold text-[#B8D97A] group-hover:underline break-all">
+              zonack@thorvonmedia.in &nearr;
+            </div>
+          </a>
+        </div>
+
+        <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+          <button type="button" data-route="businesses" class="route-trigger text-xs font-mono text-neutral-400 hover:text-white transition-colors">
+            &larr; Businesses
+          </button>
+          <button type="button" data-route="home" class="route-trigger text-xs font-mono text-neutral-400 hover:text-white transition-colors">
+            Back to Home
+          </button>
         </div>
       </div>
     </section>
@@ -490,15 +588,8 @@
   </main>
 
   <footer class="border-t border-white/10 py-5">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] font-mono text-neutral-500">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex items-center justify-center text-[11px] font-mono text-neutral-500">
       <p>&copy; <span id="year"></span> Drishtanta Baruah</p>
-      <div class="flex flex-wrap items-center gap-5">
-        <a href="https://thorvonmedia.in" target="_blank" rel="noopener noreferrer" class="hover:text-white">thorvonmedia.in</a>
-        <a href="https://talent.thorvonmedia.in" target="_blank" rel="noopener noreferrer" class="hover:text-white">talent.thorvonmedia.in</a>
-        <a href="https://ss.thorvonmedia.in" target="_blank" rel="noopener noreferrer" class="hover:text-white">ss.thorvonmedia.in</a>
-        <a href="https://smb.thorvonmedia.in" target="_blank" rel="noopener noreferrer" class="hover:text-white">smb.thorvonmedia.in</a>
-        <a href="mailto:zonack@thorvonmedia.in" class="hover:text-white">zonack@thorvonmedia.in</a>
-      </div>
     </div>
   </footer>
 
@@ -509,6 +600,7 @@
       home: document.getElementById('panel-home'),
       roadmap: document.getElementById('panel-roadmap'),
       businesses: document.getElementById('panel-businesses'),
+      contact: document.getElementById('panel-contact'),
     };
 
     const navLinks = document.querySelectorAll('.nav-link');
