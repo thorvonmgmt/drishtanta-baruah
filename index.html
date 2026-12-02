@@ -57,14 +57,14 @@
 </head>
 <body class="min-h-screen flex flex-col bg-[#0A0A0A] text-[#F4F4F0] antialiased selection:bg-[#B8D97A] selection:text-[#0A0A0A]">
 
-  <!-- Minimal Obsidian Top Bar (Desktop Only: Home, Roadmap, Businesses, Contact) -->
-  <header class="hidden md:block sticky top-0 z-30 bg-[#0A0A0A]/90 backdrop-blur border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-8 h-16 flex items-center justify-center">
-      <nav class="flex items-center gap-10 text-xs font-medium tracking-wide text-neutral-400">
-        <button type="button" data-route="home" class="nav-link route-trigger hover:text-white transition-colors">home</button>
-        <button type="button" data-route="roadmap" class="nav-link route-trigger hover:text-white transition-colors">roadmap</button>
-        <button type="button" data-route="businesses" class="nav-link route-trigger hover:text-white transition-colors">businesses</button>
-        <button type="button" data-route="contact" class="nav-link route-trigger hover:text-white transition-colors">contact</button>
+  <!-- Minimal Obsidian Top Bar (Mobile + Desktop: Home, Roadmap, Businesses, Contact) -->
+  <header class="sticky top-0 z-30 bg-[#0A0A0A]/90 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-3 sm:px-8 h-14 md:h-16 flex items-center justify-center">
+      <nav class="flex items-center gap-1 sm:gap-4 md:gap-10 p-1 md:p-0 rounded-full bg-white/[0.04] md:bg-transparent border border-white/10 md:border-0 text-[11px] sm:text-xs font-medium tracking-wide text-neutral-400">
+        <button type="button" data-route="home" class="nav-link route-trigger px-3 py-1.5 md:p-0 rounded-full hover:text-white transition-colors">home</button>
+        <button type="button" data-route="roadmap" class="nav-link route-trigger px-3 py-1.5 md:p-0 rounded-full hover:text-white transition-colors">roadmap</button>
+        <button type="button" data-route="businesses" class="nav-link route-trigger px-3 py-1.5 md:p-0 rounded-full hover:text-white transition-colors">businesses</button>
+        <button type="button" data-route="contact" class="nav-link route-trigger px-3 py-1.5 md:p-0 rounded-full hover:text-white transition-colors">contact</button>
       </nav>
     </div>
   </header>
@@ -624,7 +624,11 @@
       });
       navLinks.forEach((link) => {
         const isCurrent = link.dataset.route === target;
-        link.classList.toggle('text-[#B8D97A]', isCurrent);
+        link.classList.toggle('bg-[#B8D97A]', isCurrent);
+        link.classList.toggle('text-[#0A0A0A]', isCurrent);
+        link.classList.toggle('font-bold', isCurrent);
+        link.classList.toggle('md:bg-transparent', isCurrent);
+        link.classList.toggle('md:text-[#B8D97A]', isCurrent);
         link.classList.toggle('text-neutral-400', !isCurrent);
       });
       if (pushHash) {
