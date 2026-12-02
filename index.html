@@ -226,12 +226,12 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 2: JOURNEY (PEAK TIMELINE, YEARS ONLY) ==================== -->
-    <section id="panel-roadmap" class="tab-panel scroll-mt-16 py-10 sm:py-16">
-      <div class="max-w-5xl mx-auto px-5 sm:px-8">
-        <div id="roadmap-start" class="text-center max-w-2xl mx-auto mb-10 sm:mb-12 space-y-3">
+    <!-- ==================== TAB 2: CLASSIC WINDING ROADMAP (YEARS ONLY) ==================== -->
+    <section id="panel-roadmap" class="tab-panel scroll-mt-16 py-10 sm:py-20">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8">
+        <div id="roadmap-start" class="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-3">
           <span class="font-mono text-xs uppercase tracking-[0.22em] text-[#B8D97A]">
-            Drishtanta Baruah &middot; Journey
+            Drishtanta Baruah &middot; Roadmap
           </span>
           <h2 class="font-serif text-3xl sm:text-5xl text-white tracking-tight">
             Doing and running businesses from a very young age.
@@ -239,110 +239,103 @@
           <p class="text-sm text-neutral-400">
             Every skill was earned by doing it myself — from editing my own videos to building distribution systems.
           </p>
-        </div>
-
-        <!-- Horizontal Peak Graph Timeline (Inspired by Reference 2, Dark Obsidian + #B8D97A) -->
-        <div class="rounded-3xl bg-[#121212] border border-white/10 p-5 sm:p-8 mb-10 overflow-x-auto">
-          <div class="min-w-[600px]">
-            <!-- Peak Labels -->
-            <div class="grid grid-cols-5 gap-2 text-center mb-2">
-              <div class="space-y-0.5">
-                <span class="block font-mono text-[10px] text-[#B8D97A]">2020</span>
-                <span class="block font-display font-bold text-xs text-white">YouTube (~200K)</span>
-              </div>
-              <div class="space-y-0.5">
-                <span class="block font-mono text-[10px] text-[#B8D97A]">2022</span>
-                <span class="block font-display font-bold text-xs text-white">Design &amp; Graphics</span>
-              </div>
-              <div class="space-y-0.5">
-                <span class="block font-mono text-[10px] text-[#B8D97A]">2024</span>
-                <span class="block font-display font-bold text-xs text-white">IG &amp; Startups</span>
-              </div>
-              <div class="space-y-0.5">
-                <span class="block font-mono text-[10px] text-[#B8D97A]">2025</span>
-                <span class="block font-display font-bold text-xs text-white">Sales &amp; Agency</span>
-              </div>
-              <div class="space-y-0.5">
-                <span class="block font-mono text-[10px] text-[#B8D97A]">2026</span>
-                <span class="block font-display font-bold text-xs text-white">Now &amp; Frameworks</span>
-              </div>
-            </div>
-
-            <!-- Jagged Peak SVG Line -->
-            <svg viewBox="0 0 800 170" class="w-full h-36 sm:h-44" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <!-- Peaks -->
-              <polyline
-                points="20,145 80,88 150,145 240,104 310,145 400,74 470,145 560,24 645,145 720,62 780,145"
-                stroke="#B8D97A"
-                stroke-width="2.4"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-              />
-              <!-- Peak Nodes -->
-              <circle cx="80" cy="88" r="5" fill="#B8D97A" />
-              <circle cx="240" cy="104" r="5" fill="#0A0A0A" stroke="#B8D97A" stroke-width="2.5" />
-              <circle cx="400" cy="74" r="5" fill="#0A0A0A" stroke="#B8D97A" stroke-width="2.5" />
-              <circle cx="560" cy="24" r="6" fill="#B8D97A" />
-              <circle cx="720" cy="62" r="5" fill="#0A0A0A" stroke="#B8D97A" stroke-width="2.5" />
-              <!-- Baseline Axis -->
-              <line x1="20" y1="158" x2="780" y2="158" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" />
-              <line x1="20" y1="152" x2="20" y2="164" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" />
-              <line x1="780" y1="152" x2="780" y2="164" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" />
-            </svg>
-
-            <div class="flex items-center justify-between text-[11px] font-mono text-neutral-400 pt-1">
-              <span>2020</span>
-              <span class="text-neutral-500 uppercase tracking-widest text-[10px]">Key Milestones</span>
-              <span>2026</span>
-            </div>
+          <div class="pt-2">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#B8D97A]/30 bg-[#B8D97A]/10 text-[11px] font-mono text-[#B8D97A]">
+              5 Stages &darr;
+            </span>
           </div>
         </div>
 
-        <!-- Milestone Breakdown (Years Only) -->
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <div class="rounded-2xl bg-[#121212] border border-white/10 p-5 space-y-2">
-            <span class="font-mono text-xs text-[#B8D97A]">2020 &middot; ~200K VIEWS</span>
-            <h3 class="font-display font-bold text-lg text-white">YouTube &amp; Self-Taught Craft</h3>
-            <p class="text-sm text-neutral-400 leading-relaxed">
-              Started a YouTube channel and did everything myself — content creation, graphic designing, video editing, and studying every trend. Scaled it to ~200K views.
-            </p>
-          </div>
+        <!-- Winding Classic Timeline (Desktop + Mobile) -->
+        <div class="relative">
+          <!-- Desktop Center Winding SVG Path -->
+          <svg class="hidden md:block absolute left-1/2 -translate-x-1/2 top-0 h-full w-48 pointer-events-none opacity-55" viewBox="0 0 200 900" preserveAspectRatio="none" fill="none">
+            <path
+              d="M100 0 C 100 70, 175 90, 145 155 C 115 220, 25 230, 55 305 C 85 380, 175 390, 145 465 C 115 540, 25 560, 55 635 C 85 710, 165 735, 130 810 C 105 860, 100 880, 100 900"
+              stroke="#B8D97A"
+              stroke-width="1.5"
+            />
+          </svg>
 
-          <div class="rounded-2xl bg-[#121212] border border-white/10 p-5 space-y-2">
-            <span class="font-mono text-xs text-[#B8D97A]">2022 &middot; DESIGN</span>
-            <h3 class="font-display font-bold text-lg text-white">Founders, Businesses &amp; Educators</h3>
-            <p class="text-sm text-neutral-400 leading-relaxed">
-              Designed thumbnails and graphics for founders, businesses, and educators — learning how visual packaging drives clicks, trust, and retention.
-            </p>
-          </div>
+          <!-- Mobile Left Winding SVG Path -->
+          <svg class="md:hidden absolute left-0 top-0 h-full w-10 pointer-events-none opacity-65" viewBox="0 0 40 900" preserveAspectRatio="none" fill="none">
+            <path
+              d="M18 0 C 18 55, 34 80, 22 145 C 10 210, 4 235, 18 300 C 32 365, 34 395, 20 460 C 6 525, 8 560, 20 625 C 32 690, 30 735, 18 800 C 10 845, 18 875, 18 900"
+              stroke="#B8D97A"
+              stroke-width="1.6"
+            />
+          </svg>
 
-          <div class="rounded-2xl bg-[#121212] border border-white/10 p-5 space-y-2">
-            <span class="font-mono text-xs text-[#B8D97A]">2024 &middot; INSTAGRAM &amp; STARTUPS</span>
-            <h3 class="font-display font-bold text-lg text-white">Instagram Content &amp; Founders</h3>
-            <p class="text-sm text-neutral-400 leading-relaxed">
-              Moved deep into Instagram content and worked directly with startups and startup founders — seeing how teams ship, position products, and grow.
-            </p>
-          </div>
+          <div class="space-y-10 md:space-y-14 relative z-10">
+            <!-- 01: 2020 -->
+            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
+              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
+              <div class="md:text-right space-y-2">
+                <span class="font-mono text-xs text-[#B8D97A]">2020 &middot; ~200K VIEWS</span>
+                <h3 class="font-display font-bold text-xl text-white">YouTube &amp; Self-Taught Craft</h3>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                  Started a YouTube channel and did everything myself — content creation, graphic designing, video editing, and studying every trend. Scaled it to ~200K views.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
 
-          <div class="rounded-2xl bg-[#121212] border border-white/10 p-5 space-y-2">
-            <span class="font-mono text-xs text-[#B8D97A]">2025 – PRESENT &middot; AGENCY</span>
-            <h3 class="font-display font-bold text-lg text-white">Sales, Out-Pitching &amp; Thorvon Media</h3>
-            <p class="text-sm text-neutral-400 leading-relaxed">
-              Did out-pitching and sales for websites and social media, and launched my own agency — <strong>Thorvon Media</strong> — providing post-production and distribution.
-            </p>
-          </div>
+            <!-- 02: 2022 -->
+            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
+              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
+              <div class="hidden md:block"></div>
+              <div class="space-y-2">
+                <span class="font-mono text-xs text-[#B8D97A]">2022 &middot; DESIGN</span>
+                <h3 class="font-display font-bold text-xl text-white">Thumbnails &amp; Graphics for Founders &amp; Educators</h3>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                  Designed thumbnails and graphics for founders, businesses, and educators — learning how visual packaging drives clicks, trust, and retention.
+                </p>
+              </div>
+            </div>
 
-          <div class="rounded-2xl bg-[#121212] border border-white/10 p-5 space-y-2 sm:col-span-2 lg:col-span-2">
-            <span class="font-mono text-xs text-[#B8D97A]">2026 &middot; NOW &amp; FRAMEWORKS</span>
-            <h3 class="font-display font-bold text-lg text-white">Studying Businesses &amp; Building Through College</h3>
-            <p class="text-sm text-neutral-400 leading-relaxed">
-              Running Thorvon Media, developing structured products like <strong>SecondShelf</strong> and <strong>Save My Boards</strong>, and building references and frameworks for a strong network to pursue through college and beyond.
-            </p>
+            <!-- 03: 2024 -->
+            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
+              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
+              <div class="md:text-right space-y-2">
+                <span class="font-mono text-xs text-[#B8D97A]">2024 &middot; INSTAGRAM &amp; STARTUPS</span>
+                <h3 class="font-display font-bold text-xl text-white">Instagram Content &amp; Startup Founders</h3>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                  Moved deep into Instagram content and worked directly with startups and startup founders — seeing how teams ship, position products, and grow from the inside.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
+
+            <!-- 04: 2025 - Present -->
+            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
+              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
+              <div class="hidden md:block"></div>
+              <div class="space-y-2">
+                <span class="font-mono text-xs text-[#B8D97A]">2025 – PRESENT &middot; AGENCY</span>
+                <h3 class="font-display font-bold text-xl text-white">Sales, Out-Pitching &amp; My Own Agency</h3>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                  Did out-pitching and sales for websites and social media, and launched my own agency — <strong>Thorvon Media</strong> — providing post-production and distribution.
+                </p>
+              </div>
+            </div>
+
+            <!-- 05: 2026 -->
+            <div class="relative pl-12 md:pl-0 md:grid md:grid-cols-2 md:gap-16 items-center">
+              <span class="md:hidden absolute left-[13px] top-1.5 w-3 h-3 rounded-full bg-[#0A0A0A] border-2 border-[#B8D97A] ring-4 ring-[#0A0A0A]"></span>
+              <div class="md:text-right space-y-2">
+                <span class="font-mono text-xs text-[#B8D97A]">2026 &middot; NOW &amp; FRAMEWORKS</span>
+                <h3 class="font-display font-bold text-xl text-white">Studying Businesses &amp; Building Through College</h3>
+                <p class="text-sm text-neutral-400 leading-relaxed">
+                  Running Thorvon Media, developing structured products like <strong>SecondShelf</strong> and <strong>Save My Boards</strong>, and building frameworks and networks for college and beyond.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
           </div>
         </div>
 
         <!-- Personal Note -->
-        <div class="mt-8 rounded-2xl bg-[#121212] border border-white/10 p-6 sm:p-7 space-y-2">
+        <div class="mt-14 rounded-2xl bg-[#121212] border border-white/10 p-6 sm:p-8 space-y-3">
           <span class="font-mono text-[11px] uppercase tracking-[0.2em] text-[#B8D97A]">
             A Personal Note
           </span>
@@ -351,7 +344,7 @@
           </p>
         </div>
 
-        <div class="mt-12 pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+        <div class="mt-16 pt-8 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
           <button type="button" data-route="home" class="route-trigger text-xs font-mono text-neutral-400 hover:text-white transition-colors">
             &larr; Back to Home
           </button>
@@ -379,9 +372,9 @@
           </p>
         </div>
 
-        <!-- Pinboard / Connected Evidence-Board Layout (Reference 3, Dark Obsidian UI/UX) -->
-        <div class="relative rounded-3xl bg-[#0F0F0F] border border-white/10 p-5 sm:p-8 md:p-10 overflow-hidden" style="background-image: radial-gradient(rgba(255,255,255,0.06) 1px, transparent 1px); background-size: 22px 22px;">
-          <!-- Connecting Red/Sage String SVG (Desktop) -->
+        <!-- Pinboard on Laptop (md+), Clean Full-Width Stack on Mobile -->
+        <div class="relative md:rounded-3xl md:bg-[#0F0F0F] md:border md:border-white/10 md:p-10 md:overflow-hidden md:bg-[radial-gradient(rgba(255,255,255,0.06)_1px,transparent_1px)] md:[background-size:22px_22px]">
+          <!-- Connecting Red/Sage String SVG (Desktop Only) -->
           <svg class="hidden md:block absolute inset-0 w-full h-full pointer-events-none opacity-65" viewBox="0 0 1000 620" preserveAspectRatio="none" fill="none">
             <line x1="260" y1="36" x2="740" y2="36" stroke="#EF4444" stroke-width="1.6" stroke-dasharray="5 5" />
             <line x1="260" y1="36" x2="260" y2="340" stroke="#EF4444" stroke-width="1.6" />
@@ -389,20 +382,20 @@
             <line x1="740" y1="36" x2="740" y2="340" stroke="#EF4444" stroke-width="1.6" />
           </svg>
 
-          <div class="relative z-10 grid md:grid-cols-2 gap-6 sm:gap-8">
-            <!-- Pinned Card 1: Thorvon Media -->
-            <div class="relative md:-rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-7 pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
-              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
+          <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 md:gap-8">
+            <!-- Card 1: Thorvon Media -->
+            <div class="relative md:-rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-5 sm:p-7 md:pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
+              <span class="hidden md:block absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
               <div class="space-y-4">
-                <div class="flex items-center justify-between gap-3">
-                  <span class="inline-flex items-center font-sans font-extrabold text-xl tracking-tighter text-white select-none">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center font-sans font-extrabold text-lg sm:text-xl tracking-tighter text-white select-none">
                     thorvon
-                    <svg class="w-5 h-5 -mx-0.5 text-[#7AE858] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 -mx-0.5 text-[#7AE858] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                       <path d="M13 2L4.5 13.5H11L9.5 22L19.5 10.5H13L13 2Z" />
                     </svg>
                     media
                   </span>
-                  <span class="font-mono text-[10px] uppercase tracking-wider text-[#B8D97A] border border-[#B8D97A]/30 px-2.5 py-1 rounded-full">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-[#B8D97A] border border-[#B8D97A]/30 px-2.5 py-1 rounded-full shrink-0">
                     Running Agency
                   </span>
                 </div>
@@ -410,7 +403,7 @@
                   My running agency providing <strong>post-production, media, and distribution</strong> — helping founders, creators, and businesses turn content into consistent reach.
                 </p>
               </div>
-              <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between gap-3">
+              <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
                 <a href="https://thorvonmedia.in" target="_blank" rel="noopener noreferrer" class="text-xs font-mono font-semibold text-[#B8D97A] hover:underline">
                   thorvonmedia.in &nearr;
                 </a>
@@ -420,19 +413,19 @@
               </div>
             </div>
 
-            <!-- Pinned Card 2: Thorvon Talent -->
-            <div class="relative md:rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-7 pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
-              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
+            <!-- Card 2: Thorvon Talent -->
+            <div class="relative md:rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-5 sm:p-7 md:pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
+              <span class="hidden md:block absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
               <div class="space-y-4">
-                <div class="flex items-center justify-between gap-3">
-                  <span class="inline-flex items-center gap-1.5 font-sans text-xl tracking-tight text-white select-none">
-                    <svg class="w-5 h-5 text-[#8FF258] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1.5 font-sans text-lg sm:text-xl tracking-tight text-white select-none">
+                    <svg class="w-4 h-4 sm:w-5 sm:h-5 text-[#8FF258] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                       <path d="M13 2L4.5 13.5H11L9.5 22L19.5 10.5H13L13 2Z" />
                     </svg>
                     <span class="font-bold">Thorvon</span>
                     <span class="font-light text-neutral-200">Talent<sup class="text-[9px] ml-0.5 font-normal">™</sup></span>
                   </span>
-                  <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-300 border border-white/15 px-2.5 py-1 rounded-full">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-300 border border-white/15 px-2.5 py-1 rounded-full shrink-0">
                     Talent Wing
                   </span>
                 </div>
@@ -447,19 +440,19 @@
               </div>
             </div>
 
-            <!-- Pinned Card 3: SecondShelf -->
-            <div class="relative md:rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-7 pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
-              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
+            <!-- Card 3: SecondShelf -->
+            <div class="relative md:rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-5 sm:p-7 md:pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
+              <span class="hidden md:block absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
               <div class="space-y-4">
-                <div class="flex items-center justify-between gap-3">
-                  <span class="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-[#172B1C] border border-[#2A4931] font-serif text-xl tracking-tight leading-none select-none">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="inline-flex items-center px-3 py-1 rounded-lg bg-[#172B1C] border border-[#2A4931] font-serif text-lg sm:text-xl tracking-tight leading-none select-none">
                     <span class="text-[#F4F3EE]">Second</span><span class="italic text-[#B5D0A4] ml-0.5">Shelf</span>
                   </span>
-                  <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-400 border border-white/15 px-2.5 py-1 rounded-full">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-400 border border-white/15 px-2.5 py-1 rounded-full shrink-0">
                     Structured Business
                   </span>
                 </div>
-                <h3 class="font-display font-bold text-2xl text-white">The Second Self (SecondShelf)</h3>
+                <h3 class="font-display font-bold text-xl sm:text-2xl text-white">The Second Self (SecondShelf)</h3>
                 <p class="text-sm text-neutral-400 leading-relaxed">
                   Developed the complete framework and structure for a book reselling platform with a <strong class="text-white">curated price for each book</strong> and features not available right now — born from wanting a proper way to sell my own unused books.
                 </p>
@@ -471,25 +464,25 @@
               </div>
             </div>
 
-            <!-- Pinned Card 4: Save My Boards -->
-            <div class="relative md:-rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-7 pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
-              <span class="absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
+            <!-- Card 4: Save My Boards -->
+            <div class="relative md:-rotate-1 hover:rotate-0 transition-transform rounded-2xl bg-[#141414] border border-white/15 p-5 sm:p-7 md:pt-9 flex flex-col justify-between shadow-xl hover:border-[#B8D97A]/60">
+              <span class="hidden md:block absolute top-3 left-1/2 -translate-x-1/2 w-3 h-3 rounded-full bg-red-500 ring-4 ring-[#141414] shadow"></span>
               <div class="space-y-4">
-                <div class="flex items-center justify-between gap-3">
-                  <div class="inline-flex items-center gap-2.5">
-                    <svg class="w-9 h-9 text-blue-500 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="inline-flex items-center gap-2">
+                    <svg class="w-8 h-8 sm:w-9 sm:h-9 text-blue-500 shrink-0" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                       <rect x="2" y="2" width="32" height="32" rx="10" fill="currentColor" />
                       <path d="M11 10.5C11 9.67157 11.6716 9 12.5 9H21L25 13V25.5C25 26.3284 24.3284 27 23.5 27H12.5C11.6716 27 11 26.3284 11 25.5V10.5Z" fill="white" />
                       <path d="M21 9L25 13H22C21.4477 13 21 12.5523 21 12V9Z" fill="#CBD5E1" />
                       <path d="M14.5 19.2L17 21.7L21.8 16.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
                     </svg>
-                    <span class="font-display font-bold text-lg text-white">Save My Boards</span>
+                    <span class="font-display font-bold text-base sm:text-lg text-white">Save My Boards</span>
                   </div>
-                  <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-400 border border-white/15 px-2.5 py-1 rounded-full">
+                  <span class="font-mono text-[10px] uppercase tracking-wider text-neutral-400 border border-white/15 px-2.5 py-1 rounded-full shrink-0">
                     Structured Business
                   </span>
                 </div>
-                <h3 class="font-display font-bold text-2xl text-white">Save My Boards</h3>
+                <h3 class="font-display font-bold text-xl sm:text-2xl text-white">Save My Boards</h3>
                 <p class="text-sm text-neutral-400 leading-relaxed">
                   A structured productivity tool for students — replacing scattered CBSE documents and paper checklists with one clean place to track exam dates, syllabus progress, and study tools.
                 </p>
@@ -514,106 +507,82 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 4: CONTACT (CURATED MOSAIC, REFERENCE 1) ==================== -->
+    <!-- ==================== TAB 4: CONTACT ==================== -->
     <section id="panel-contact" class="tab-panel scroll-mt-16 py-12 sm:py-20">
-      <div class="max-w-5xl mx-auto px-5 sm:px-8 space-y-10">
-        <!-- Editorial Mosaic Grid (Inspired by Reference 1, Obsidian + #B8D97A UI/UX) -->
-        <div class="space-y-6">
-          <!-- Row 1: Headline + Instagram -->
-          <div class="grid md:grid-cols-12 gap-5 items-center">
-            <div class="md:col-span-5">
-              <span class="font-mono text-xs uppercase tracking-[0.22em] text-[#B8D97A] block mb-2">
-                Contact
-              </span>
-              <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white tracking-tight leading-[1.02]">
-                Pick your<br />channel.
-              </h2>
-            </div>
+      <div class="max-w-4xl mx-auto px-5 sm:px-8 space-y-10">
+        <div class="space-y-3">
+          <span class="font-mono text-xs uppercase tracking-[0.22em] text-[#B8D97A]">
+            Drishtanta Baruah &middot; Contact
+          </span>
+          <h2 class="font-serif text-4xl sm:text-5xl text-white tracking-tight">
+            Depends on what we’re talking about.
+          </h2>
+          <p class="text-sm sm:text-base text-neutral-400 max-w-xl">
+            Pick the right channel — whether it’s movies and pop culture, networking, or a real business proposition.
+          </p>
+        </div>
 
-            <a
-              href="https://instagram.com/drishtantab"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="md:col-span-7 group rounded-2xl bg-[#121212] border border-pink-400/25 hover:border-pink-400/70 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-all"
-            >
-              <div class="space-y-1.5">
-                <span class="font-mono text-[10px] uppercase tracking-wider text-pink-300">
-                  Pop Culture &middot; Movies &middot; Casual
-                </span>
-                <h3 class="font-display font-bold text-xl text-white">Instagram</h3>
-                <p class="text-sm text-neutral-400">
-                  Want to talk pop culture, movies, or anything casual? DM me here.
-                </p>
-              </div>
-              <span class="font-mono text-xs font-semibold text-[#B8D97A] shrink-0 group-hover:translate-x-0.5 transition-transform">
-                @drishtantab &nearr;
+        <div class="grid md:grid-cols-3 gap-5">
+          <!-- Instagram: Pop Culture & Movies -->
+          <a
+            href="https://instagram.com/drishtantab"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group rounded-3xl bg-[#121212] border border-white/15 hover:border-[#B8D97A]/60 p-7 flex flex-col justify-between transition-all"
+          >
+            <div class="space-y-3">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-pink-300 border border-pink-400/30 px-2.5 py-1 rounded-full inline-block">
+                Pop Culture &amp; Movies
               </span>
-            </a>
-          </div>
-
-          <!-- Row 2: LinkedIn + Editorial Phrase + 2026 Circles -->
-          <div class="grid md:grid-cols-12 gap-5 items-center">
-            <a
-              href="https://www.linkedin.com/in/drishtantabaruah"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="md:col-span-6 group rounded-2xl bg-[#121212] border border-sky-400/25 hover:border-sky-400/70 p-6 flex flex-col justify-between gap-4 transition-all"
-            >
-              <div class="space-y-1.5">
-                <span class="font-mono text-[10px] uppercase tracking-wider text-sky-300">
-                  Business &amp; Network
-                </span>
-                <h3 class="font-display font-bold text-xl text-white">LinkedIn</h3>
-                <p class="text-sm text-neutral-400">
-                  Connect professionally for business, media, or building in the same space.
-                </p>
-              </div>
-              <span class="font-mono text-xs font-semibold text-[#B8D97A]">
-                Connect on LinkedIn &nearr;
-              </span>
-            </a>
-
-            <div class="md:col-span-4 px-2">
-              <p class="font-serif italic text-3xl sm:text-4xl text-neutral-200 leading-tight">
-                every convo has a place.
+              <h3 class="font-display font-bold text-xl text-white">Instagram</h3>
+              <p class="text-sm text-neutral-400 leading-relaxed">
+                If you want to talk about pop culture, movies, cinema, or anything casual — DM me here.
               </p>
             </div>
-
-            <!-- Stacked 2026 Circles (from Reference 1) -->
-            <div class="hidden md:flex md:col-span-2 flex-col items-center justify-center gap-1.5">
-              <span class="w-8 h-8 rounded-full border border-white/25"></span>
-              <span class="w-8 h-8 rounded-full border border-[#B8D97A] flex items-center justify-center font-mono text-[10px] font-bold text-[#B8D97A]">20</span>
-              <span class="w-8 h-8 rounded-full border border-[#B8D97A] flex items-center justify-center font-mono text-[10px] font-bold text-[#B8D97A]">26</span>
-              <span class="w-8 h-8 rounded-full border border-white/25"></span>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-xs font-semibold text-[#B8D97A] group-hover:underline">
+              @drishtantab &nearr;
             </div>
-          </div>
+          </a>
 
-          <!-- Row 3: Closing Phrase + Direct Email -->
-          <div class="grid md:grid-cols-12 gap-5 items-center">
-            <div class="md:col-span-5">
-              <p class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-none">
-                It’s <span class="text-[#B8D97A]">curated.</span>
+          <!-- LinkedIn: Business & Networking -->
+          <a
+            href="https://www.linkedin.com/in/drishtantabaruah"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group rounded-3xl bg-[#121212] border border-white/15 hover:border-[#B8D97A]/60 p-7 flex flex-col justify-between transition-all"
+          >
+            <div class="space-y-3">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-sky-300 border border-sky-400/30 px-2.5 py-1 rounded-full inline-block">
+                Connect &amp; Network
+              </span>
+              <h3 class="font-display font-bold text-xl text-white">LinkedIn</h3>
+              <p class="text-sm text-neutral-400 leading-relaxed">
+                If you’re looking to connect professionally, talk business, or build in the same space.
               </p>
             </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-xs font-semibold text-[#B8D97A] group-hover:underline">
+              Connect on LinkedIn &nearr;
+            </div>
+          </a>
 
-            <a
-              href="mailto:zonack@thorvonmedia.in"
-              class="md:col-span-7 group rounded-2xl bg-[#121212] border border-[#B8D97A]/35 hover:border-[#B8D97A] p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 transition-all"
-            >
-              <div class="space-y-1.5">
-                <span class="font-mono text-[10px] uppercase tracking-wider text-[#B8D97A]">
-                  Opportunities &amp; Propositions
-                </span>
-                <h3 class="font-display font-bold text-xl text-white">Direct Email</h3>
-                <p class="text-sm text-neutral-400">
-                  Have a business opportunity or serious proposition? Write straight here.
-                </p>
-              </div>
-              <span class="font-mono text-xs font-semibold text-[#B8D97A] shrink-0 break-all">
-                zonack@thorvonmedia.in &nearr;
+          <!-- Email: Business Opportunities & Propositions -->
+          <a
+            href="mailto:zonack@thorvonmedia.in"
+            class="group rounded-3xl bg-[#121212] border border-white/15 hover:border-[#B8D97A]/60 p-7 flex flex-col justify-between transition-all"
+          >
+            <div class="space-y-3">
+              <span class="font-mono text-[10px] uppercase tracking-wider text-[#B8D97A] border border-[#B8D97A]/30 px-2.5 py-1 rounded-full inline-block">
+                Opportunities &amp; Deals
               </span>
-            </a>
-          </div>
+              <h3 class="font-display font-bold text-xl text-white">Direct Email</h3>
+              <p class="text-sm text-neutral-400 leading-relaxed">
+                Got a business opportunity, agency inquiry, or serious proposition? Send it straight here.
+              </p>
+            </div>
+            <div class="mt-6 pt-4 border-t border-white/10 font-mono text-xs font-semibold text-[#B8D97A] group-hover:underline break-all">
+              zonack@thorvonmedia.in &nearr;
+            </div>
+          </a>
         </div>
 
         <div class="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
