@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Mr+De+Haviland&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
     rel="stylesheet"
   />
   <script src="https://cdn.tailwindcss.com"></script>
@@ -24,7 +24,6 @@
             sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
             display: ['"Bricolage Grotesque"', '"Plus Jakarta Sans"', 'sans-serif'],
             serif: ['"Instrument Serif"', 'Georgia', 'serif'],
-            signature: ['"Mr De Haviland"', 'cursive'],
             mono: ['"JetBrains Mono"', 'monospace'],
           },
         },
@@ -55,30 +54,14 @@
 </head>
 <body class="min-h-screen flex flex-col bg-[#0A0A0A] text-[#F4F4F0] antialiased selection:bg-[#B8D97A] selection:text-[#0A0A0A]">
 
-  <!-- Minimal Obsidian Top Bar with Block-Letter Initials -->
-  <header class="sticky top-0 z-30 bg-[#0A0A0A]/90 backdrop-blur border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
-      <button type="button" data-route="home" class="route-trigger group flex flex-col items-start leading-none py-1">
-        <span class="font-signature text-[28px] sm:text-[32px] leading-none text-white group-hover:text-[#B8D97A] transition-colors -rotate-2">
-          Drishtanta Baruah
-        </span>
-        <svg class="w-28 sm:w-32 h-2 -mt-1 text-[#B8D97A]/80 group-hover:text-[#B8D97A] transition-colors" viewBox="0 0 140 10" fill="none" aria-hidden="true">
-          <path d="M2 7.5C38 4.5 92 2.5 138 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-        </svg>
-      </button>
-
-      <nav class="flex items-center gap-5 sm:gap-8 text-xs font-medium tracking-wide text-neutral-400">
+  <!-- Minimal Obsidian Top Bar (Desktop Only: Home, Roadmap, Businesses) -->
+  <header class="hidden md:block sticky top-0 z-30 bg-[#0A0A0A]/90 backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-8 h-16 flex items-center justify-center">
+      <nav class="flex items-center gap-10 text-xs font-medium tracking-wide text-neutral-400">
         <button type="button" data-route="home" class="nav-link route-trigger hover:text-white transition-colors">home</button>
         <button type="button" data-route="roadmap" class="nav-link route-trigger hover:text-white transition-colors">roadmap</button>
         <button type="button" data-route="businesses" class="nav-link route-trigger hover:text-white transition-colors">businesses</button>
       </nav>
-
-      <a
-        href="mailto:zonack@thorvonmedia.in"
-        class="hidden sm:inline-flex items-center px-4 py-1.5 rounded-full border border-white/20 hover:border-[#B8D97A] hover:text-[#B8D97A] text-xs font-mono text-neutral-200 transition-colors"
-      >
-        zonack@thorvonmedia.in
-      </a>
     </div>
   </header>
 
