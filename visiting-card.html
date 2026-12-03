@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drishtanta Baruah | Visiting Card</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%232563EB' d='M16 2l4.2 8.8L30 12.2l-7 6.8 1.7 9.8L16 24.1 7.3 28.8 9 19l-7-6.8 9.8-1.4z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            display: ['"Bricolage Grotesque"', '"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0A0A0A;
+      color: #F4F4F0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .card-35x2 {
+      width: 3.5in;
+      height: 2in;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-sheet {
+        padding: 0.4in !important;
+        gap: 0.25in !important;
+      }
+      .card-35x2 {
+        box-shadow: none !important;
+        border: 0.5pt solid #262626 !important;
+        page-break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-6 sm:p-10 bg-[#0A0A0A]">
+
+  <!-- Screen Controls -->
+  <div class="no-print max-w-3xl w-full flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-10 pb-6 border-b border-white/10">
+    <div>
+      <p class="font-mono text-[11px] uppercase tracking-[0.22em] text-[#B8D97A]">
+        Print-Ready &middot; 3.5&Prime; &times; 2&Prime;
+      </p>
+      <h1 class="font-display font-bold text-xl text-white mt-1">
+        Visiting Card Preview
+      </h1>
+    </div>
+    <button
+      type="button"
+      onclick="window.print()"
+      class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-[#B8D97A] hover:bg-[#c8e68f] text-[#0A0A0A] text-xs font-bold transition-colors cursor-pointer"
+    >
+      Print / Save as PDF &darr;
+    </button>
+  </div>
+
+  <!-- Front & Back Cards -->
+  <div class="print-sheet flex flex-col lg:flex-row items-center justify-center gap-8 sm:gap-10">
+
+    <!-- FRONT SIDE -->
+    <div class="space-y-2.5">
+      <p class="no-print font-mono text-[10px] uppercase tracking-[0.22em] text-neutral-500 text-center">
+        Front
+      </p>
+      <div class="card-35x2 rounded-xl bg-[#0A0A0A] border border-white/15 p-5 flex flex-col justify-between shadow-2xl relative overflow-hidden">
+        <!-- Top Row -->
+        <div class="flex items-center justify-between">
+          <span class="font-mono text-[8px] uppercase tracking-[0.22em] text-[#B8D97A]">
+            Systems &amp; Distribution
+          </span>
+          <span class="w-1.5 h-1.5 rounded-full bg-[#B8D97A]"></span>
+        </div>
+
+        <!-- Center Name & Line -->
+        <div class="space-y-1.5">
+          <h2 class="font-display font-extrabold text-[22px] tracking-tight text-white lowercase leading-none">
+            drishtanta baruah<span class="text-[#B8D97A]">.</span>
+          </h2>
+          <p class="font-serif italic text-[13px] text-neutral-300 leading-snug">
+            Building systems and distribution that make great work better.
+          </p>
+        </div>
+
+        <!-- Bottom Contact Row (Clean, No Links) -->
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between text-[9px] font-mono text-neutral-300">
+          <span>Thorvon Media</span>
+          <span class="text-[#B8D97A]">zonack@thorvonmedia.in</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BACK SIDE -->
+    <div class="space-y-2.5">
+      <p class="no-print font-mono text-[10px] uppercase tracking-[0.22em] text-neutral-500 text-center">
+        Back
+      </p>
+      <div class="card-35x2 rounded-xl bg-gradient-to-b from-[#17241A] to-[#0B0F0C] border border-[#B8D97A]/30 p-5 flex flex-col justify-between shadow-2xl relative overflow-hidden">
+        <div class="flex items-center justify-between text-[8px] font-mono text-[#B8D97A]/80 uppercase tracking-[0.2em]">
+          <span>Systems</span>
+          <span>Distribution</span>
+        </div>
+
+        <!-- Center Logo + Minimal Signal Line -->
+        <div class="flex flex-col items-center justify-center gap-2.5 my-auto">
+          <span class="inline-flex items-center font-sans font-extrabold text-[22px] tracking-tighter text-white select-none">
+            thorvon
+            <svg class="w-5 h-5 -mx-0.5 text-[#7AE858] shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M13 2L4.5 13.5H11L9.5 22L19.5 10.5H13L13 2Z" />
+            </svg>
+            media
+          </span>
+          <svg viewBox="0 0 180 28" class="w-36 h-5 text-[#B8D97A]/70" fill="none">
+            <path d="M8 22 C 42 22, 54 6, 90 14 C 126 22, 140 6, 172 8" stroke="currentColor" stroke-width="1.6" />
+            <circle cx="90" cy="14" r="2.8" fill="currentColor" />
+            <circle cx="172" cy="8" r="2.8" fill="currentColor" />
+          </svg>
+        </div>
+
+        <div class="flex items-center justify-center text-[8px] font-mono uppercase tracking-[0.24em] text-neutral-400">
+          Founder &middot; Drishtanta Baruah
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
